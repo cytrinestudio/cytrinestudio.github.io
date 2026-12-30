@@ -82,6 +82,15 @@ p{max-width:58ch;text-wrap:pretty}
 .retrato{aspect-ratio:4/5}.retrato img{object-position:38% 30%}
 .sobre p+p{margin-top:16px}.sobre .bajada{margin-bottom:22px}
 
+/* formación: la lista entera, chica, debajo de la foto y el texto */
+.formacion{grid-column:1/-1}
+.formacion h3{margin-bottom:14px}
+.formacion ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,2.6vw,32px)}
+.formacion li{display:flex;flex-direction:column;padding:16px 0 18px;border-top:1px solid var(--linea);font-size:15.5px;line-height:1.5}
+.formacion b{font-weight:600}
+.formacion .etiqueta{margin-top:auto;padding-top:6px}
+@media (max-width:1000px){.formacion ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.formacion ul{grid-template-columns:minmax(0,1fr)}}
 /* cómo trabajamos e iconitos */
 .pasos,.lista-servicios{list-style:none;display:grid;margin-top:clamp(36px,5vw,56px)}
 .pasos{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
