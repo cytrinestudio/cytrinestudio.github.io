@@ -1,6 +1,6 @@
-/* Cytrine Studio · estilos del portfolio · marca v7, versión liviana (diciembre 2026)
+/* Cytrine · estilos de la web · marca nueva, manual v9 (diciembre 2026)
    Mucho aire, títulos en Figtree Bold de tamaño medio, líneas de 1 px e iconitos.
-   Crema de base, café para textos, citrino protagonista y oliva de acompañante. Sin servicios externos. */
+   Crema de base, dorado protagonista, verde, marrón en botones y casi negro en los textos. Sin servicios externos. */
 @font-face{font-family:"Figtree";src:url("../fuentes/figtree-700.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fuentes/inter-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter";src:url("../fuentes/inter-500.woff2") format("woff2");font-weight:500;font-display:swap}
@@ -8,19 +8,19 @@
 @font-face{font-family:"Special Elite";src:url("../fuentes/special-elite-400.woff2") format("woff2");font-weight:400;font-display:swap}
 
 :root{
-  --crema:#FFFCF5; --citrino:#FFC60B; --oliva:#7C7E69; --cafe:#351D0C; --papel:#F5EFE2;
-  --cafe-suave:#6E5A4B; --linea:#E3D9C5;
+  --crema:#FFFCF5; --dorado:#E0AB5B; --verde:#7C7E69; --marron:#6E4C41; --negro:#251915; --papel:#F6EFE0;
+  --linea:#E3D9C5;
   --titulo:"Figtree",system-ui,sans-serif; --texto:"Inter",system-ui,sans-serif; --maquina:"Special Elite","Courier New",monospace;
   --radio:14px; --aire:clamp(72px,9.5vw,128px); color-scheme:light;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{background:var(--crema);color:var(--cafe);font:16.5px/1.65 var(--texto);overflow-x:hidden}
+body{background:var(--crema);color:var(--negro);font:16.5px/1.65 var(--texto);overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.saltar{position:absolute;left:-999px;top:8px;background:var(--cafe);color:var(--crema);padding:8px 12px;z-index:50}
+.saltar{position:absolute;left:-999px;top:8px;background:var(--negro);color:var(--crema);padding:8px 12px;z-index:50}
 .saltar:focus{left:8px}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 max(24px,env(safe-area-inset-left,0px))}
@@ -30,105 +30,100 @@ h1,h2,h3{font-family:var(--titulo);font-weight:700;line-height:1.12;letter-spaci
 h2{font-size:clamp(28px,3.5vw,40px);margin-bottom:16px}
 h3{font-size:19px;letter-spacing:-.008em;margin-bottom:6px}
 p{max-width:58ch;text-wrap:pretty}
-.bajada{font-size:clamp(17.5px,1.7vw,19.5px);line-height:1.6;max-width:46ch;color:var(--cafe-suave)}
-.etiqueta,.nota{font:14.5px/1.4 var(--maquina);color:var(--cafe-suave)}
+.bajada{font-size:clamp(17.5px,1.7vw,19.5px);line-height:1.6;max-width:46ch;color:var(--negro)}
+.etiqueta,.nota{font:14.5px/1.4 var(--maquina);color:var(--negro)}
 .ico{width:44px;height:44px;margin-left:-5px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round;display:block}
-.ico .acento{fill:var(--citrino);stroke:var(--citrino)}
+.ico .acento{fill:var(--dorado);stroke:var(--dorado)}
 
-/* logo v7: isologo + "Cytrine" en Marck Script, en curvas (svg). Isologo de 1,05 em, separado 0,24 em */
-.firma{display:inline-flex;align-items:center;gap:.24em;line-height:1;text-decoration:none;color:var(--cafe)}
-.firma .nombre{height:1.012em;width:auto;flex:none;fill:currentColor;transform:translateY(0.183em)}
-.firma .iso{width:1.05em;height:1.05em;flex:none}
-.iso{color:var(--cafe);overflow:visible}
-.sol{fill:var(--sol,#FFC60B)}
+/* logo v9: «Cytrine» dibujado, solo. El girasol y los círculos no van pegados al nombre */
+.firma{display:inline-block;line-height:0;text-decoration:none}
+.firma img{height:46px;width:auto}
 
 /* navegación */
 .nav{position:sticky;top:0;z-index:20;background:rgba(255,252,245,.95);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
-.nav .firma{font-size:32px}
 .nav ul{list-style:none;display:flex;align-items:center;gap:26px;font-size:15px}
 .nav a{text-decoration:none}
 .nav ul a:not(.pastilla):hover{text-decoration:underline;text-underline-offset:6px}
-.pastilla{display:inline-flex;align-items:center;min-height:40px;padding:0 17px;border-radius:999px;background:var(--citrino);font-weight:500;white-space:nowrap}
-@media (max-width:760px){.nav li:not(:last-child){display:none}.nav .wrap{height:64px}.nav .firma{font-size:28px}}
+.pastilla{display:inline-flex;align-items:center;min-height:40px;padding:0 17px;border-radius:999px;background:var(--dorado);font-weight:500;white-space:nowrap}
+@media (max-width:760px){.nav li:not(:last-child){display:none}.nav .wrap{height:64px}.nav .firma img{height:40px}}
 
 /* botones */
-.boton{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--cafe);color:var(--crema);font-weight:500;font-size:16px;text-decoration:none;transition:background .2s}
-.boton:hover{background:#54331b}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--marron);color:var(--crema);font-weight:500;font-size:16px;text-decoration:none;transition:background .2s}
+.boton:hover{background:var(--negro)}
 .enlace{display:inline-flex;align-items:center;min-height:48px;text-underline-offset:6px;text-decoration-thickness:1px}
 .enlaces{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:30px}
 
 /* portada */
-.portada{padding:clamp(36px,5vw,64px) 0 var(--aire)}
-.portada .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,88px);align-items:center}
-.portada h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.026em;margin-bottom:12px}
-.portada .rol{font-weight:500;margin-bottom:26px}
-.foto-portada,.retrato,.imagen,.objeto,.foto-contacto{border-radius:var(--radio);overflow:hidden}
-.foto-portada{aspect-ratio:4/5}
-.foto-portada img,.retrato img,.imagen img,.foto-contacto img{width:100%;height:100%;object-fit:cover}
-.foto-portada img{object-position:38% 30%}
+.portada{padding:0;background:var(--dorado);overflow:hidden}
+.portada .fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 100%}
+.portada .wrap{position:relative;display:flex;align-items:center;min-height:clamp(540px,calc(100vh - 72px),860px);padding-top:48px;padding-bottom:48px}
+.portada .texto{max-width:500px}
+.portada h1{font-size:clamp(46px,6.2vw,78px);line-height:1.02;letter-spacing:-.028em;margin-bottom:22px}
+.portada .bajada{max-width:34ch}
+.portada .nota{margin-top:34px;color:var(--negro)}
+@media (max-width:1080px){
+  .portada .wrap{display:block;width:100%;min-height:0;padding-top:44px;padding-bottom:0}.portada .fondo{position:relative;height:auto;aspect-ratio:1/1;object-position:68% 100%;margin-top:-8px;-webkit-mask-image:linear-gradient(transparent,#000 26%);mask-image:linear-gradient(transparent,#000 26%)}.portada{display:flex;flex-direction:column-reverse}
+}
+@media (min-width:600px) and (max-width:1080px){.portada .fondo{aspect-ratio:16/9;object-position:50% 100%}}
+/* pantallas anchas: la silla entera a la derecha, fundida con el dorado */
+@media (min-width:1081px) and (min-aspect-ratio:17/10){.portada .fondo{left:auto;right:0;width:auto;aspect-ratio:16/9;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}}
+.retrato,.imagen,.foto-contacto{border-radius:var(--radio);overflow:hidden}
+.retrato img,.imagen img,.foto-contacto img{width:100%;height:100%;object-fit:cover}
 
 /* test */
-.test{background:var(--citrino);padding:clamp(48px,6vw,80px) 0}
+.test{background:var(--dorado);padding:clamp(48px,6vw,80px) 0}
 .test .wrap{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr);gap:clamp(28px,7vw,104px);align-items:center}
-.test .flor{width:100%;max-width:300px;justify-self:center;display:block}
-.test .bajada,.test .nota{color:var(--cafe)}
+.test .flor{width:100%;max-width:300px;height:auto;justify-self:center}
+.test .bajada,.test .nota{color:var(--negro)}
 
 /* sobre mí */
-.sobre .wrap,.escritos .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(32px,7vw,104px);align-items:center}
-.retrato{aspect-ratio:4/5}.retrato img{object-position:50% 20%}
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(32px,7vw,104px);align-items:center}
+.retrato{aspect-ratio:4/5}.retrato img{object-position:38% 30%}
 .sobre p+p{margin-top:16px}.sobre .bajada{margin-bottom:22px}
-
-/* banda: la silla a sangre; la frase solo sobre la parte lisa del fondo */
-.banda{padding:0;overflow:hidden;background:#E8BE3A}
-.banda img{width:100%;aspect-ratio:21/10;object-fit:cover;object-position:50% 62%}
-.banda .texto{position:absolute;inset:0;display:flex;align-items:center}
-.banda .wrap{width:100%}
-.banda blockquote{font:700 clamp(24px,2.9vw,36px)/1.2 var(--titulo);letter-spacing:-.016em;max-width:16ch}
 
 /* cómo trabajamos e iconitos */
 .pasos,.lista-servicios{list-style:none;display:grid;margin-top:clamp(36px,5vw,56px)}
 .pasos{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .pasos .ico{width:52px;height:52px;margin-bottom:18px}
-.pasos li{border-top:1px solid var(--cafe);padding-top:22px}
+.pasos li{border-top:1px solid var(--negro);padding-top:22px}
 .lista-servicios{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4.6vw,56px) clamp(28px,4.6vw,56px)}
 .lista-servicios .ico{margin-bottom:14px}
-.pasos p,.lista-servicios p,.proyecto p{font-size:15.5px;line-height:1.55;color:var(--cafe-suave)}
+.pasos p,.lista-servicios p,.proyecto p{font-size:15.5px;line-height:1.55}
 
 /* trabajo: un mismo tono cálido para las tres fotos */
 .proyectos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,32px);margin-top:clamp(28px,4vw,44px)}
 .imagen{aspect-ratio:4/3;margin-bottom:18px}
-.imagen img{filter:saturate(.78) sepia(.08);object-position:50% 30%}
+.imagen img{object-position:50% 30%}
 .proyecto .etiqueta{display:block;margin-top:8px}
 
-/* escritos */
-.escritos{padding:clamp(56px,7vw,92px) 0}
-.escritos .objeto{max-width:260px;width:100%;justify-self:center}
-.escritos .objeto img{width:100%;height:auto}
+/* marcas sobre marrón: los tramos de color se alternan con el crema */
+.trabajo{background:var(--marron);color:var(--crema)}
+.trabajo .etiqueta{color:var(--crema)}
 
 /* contacto */
-.contacto{background:var(--oliva);color:var(--crema)}
+.contacto{background:var(--verde);color:var(--crema)}
 .contacto .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.55fr);gap:clamp(32px,7vw,104px);align-items:center}
 .contacto h2{font-size:clamp(32px,4.4vw,52px);max-width:12ch}
 .contacto .bajada,.contacto .datos{color:var(--crema)}
-.contacto .boton{background:var(--crema);color:var(--cafe)}
+.contacto .boton{background:var(--crema);color:var(--negro)}
 .contacto .boton:hover{background:#fff}
-.foto-contacto{aspect-ratio:4/5}.foto-contacto img{object-position:60% 50%}
-.datos{margin-top:22px;font:15px var(--maquina);overflow-wrap:anywhere}
+.foto-contacto{aspect-ratio:4/5}.foto-contacto img{object-position:50% 50%}
+.datos{margin-top:22px;font:17px var(--maquina);overflow-wrap:anywhere}
 
 /* pie */
 .pie{padding:36px 0 44px;font-size:14px}
 .pie .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
-.pie .firma{font-size:26px;margin-bottom:14px}
-.creditos{color:var(--cafe-suave)}
+.pie .firma{margin-bottom:14px}
+.creditos{color:var(--negro)}
 
 @media (max-width:860px){.pasos,.lista-servicios{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){
-  .portada .wrap,.sobre .wrap,.contacto .wrap,.test .wrap,.escritos .wrap{grid-template-columns:minmax(0,1fr)}
+  .sobre .wrap,.contacto .wrap,.test .wrap{grid-template-columns:minmax(0,1fr)}
   .proyectos{grid-template-columns:minmax(0,1fr);gap:44px}
   .test .flor{max-width:170px;justify-self:start}
-  .retrato,.foto-contacto{max-width:320px;width:100%}.escritos .objeto{max-width:200px;justify-self:start}
-  .banda .texto{position:static;background:var(--crema);padding:32px 0 0}.banda blockquote{max-width:16ch}.banda img{aspect-ratio:4/3}
+  .retrato,.foto-contacto{max-width:320px;width:100%}
+
   .camino{padding-top:64px}
 }
 @media (max-width:520px){
@@ -136,3 +131,51 @@ p{max-width:58ch;text-wrap:pretty}
   .pasos li,.lista-servicios li{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px}
   .pasos .ico,.lista-servicios .ico{grid-row:1/span 2;margin:0}
 }
+
+/* la línea a mano que une los tramos: cruza el borde entre dos secciones, en el aire que ya tienen */
+.hilo{position:relative;z-index:3;height:0;pointer-events:none}
+.hilo svg{position:absolute;left:0;top:calc(var(--aire) * -.78);width:100%;height:calc(var(--aire) * 1.56);display:block}
+/* su mano con la manzanilla, parada sobre la línea del último paso */
+.pasos li{position:relative}
+.flor-mano{position:absolute;right:0;bottom:100%;height:clamp(180px,17vw,236px);width:auto;max-width:none}
+@media (max-width:860px){.flor-mano{display:none}.hilo{overflow-x:clip;overflow-y:visible}.hilo svg{width:820px;left:calc(50% - 480px)}.hilo.fin svg{left:-60px}}
+
+/* ---------- movimiento (29/12/2026) ----------
+   Solo estilos, sin JavaScript. Suave y con motivo: la luz de la portada, el girasol con viento, la semilla que se dibuja y crece.
+   Con «reducir movimiento» activado, o en un navegador que no lo soporta, todo queda quieto y a la vista. */
+@media (prefers-reduced-motion:no-preference){
+  /* portada: el texto llega de a poco y pasa la luz de una ventana */
+  .portada .texto>*{animation:llega .9s cubic-bezier(.2,.7,.2,1) both}
+  .portada .texto>:nth-child(2){animation-delay:.14s}.portada .texto>:nth-child(3){animation-delay:.26s}.portada .texto>:nth-child(4){animation-delay:.38s}
+  .portada::before{content:"";position:absolute;z-index:1;inset:-20% -10%;pointer-events:none;mix-blend-mode:soft-light;filter:blur(16px);
+    background:linear-gradient(103deg,transparent 40%,#fff6dc 41% 49%,transparent 50% 52%,#fff6dc 53% 61%,transparent 62%);opacity:.6;animation:luz 26s ease-in-out infinite alternate}
+  .portada .wrap{z-index:2}
+  /* el girasol, con viento */
+  .test .flor{transform-origin:50% 50%;animation:viento 9s ease-in-out infinite alternate}
+  /* fotos y botones, al pasar el mouse */
+  .imagen img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+  .boton,.pastilla{transition:background .25s,transform .25s}
+  @media (hover:hover){.proyecto:hover .imagen img{transform:scale(1.045)}.boton:hover,.pastilla:hover{transform:translateY(-2px)}}
+  /* al bajar, cada cosa aparece cuando le toca */
+  @supports (animation-timeline:view()){
+    .servicios h2,.trabajo h2,.camino h2,.camino .bajada,.lista-servicios li,.proyecto,.test .wrap>div,.sobre .wrap>div,.contacto .texto{animation:sube linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+    .retrato img,.foto-contacto img{animation:acerca linear both;animation-timeline:view();animation-range:cover}
+    .pasos li{view-timeline:--paso;animation:sube linear both;animation-timeline:view();animation-range:entry 5% entry 75%}
+    .hilo svg{animation:raya linear both;animation-timeline:view();animation-range:entry 35% cover 62%}.hilo.vuelta svg{animation-name:raya-vuelta}
+    @media (max-width:860px){.hilo.fin svg{animation-range:entry 0% cover 36%}}
+    .flor-mano{transform-origin:50% 100%;animation:brota linear both;animation-timeline:--paso;animation-range:entry 20% cover 34%}
+    .pasos .ico>*{stroke-dasharray:60;animation:dibuja linear both;animation-timeline:--paso;animation-range:entry 30% cover 28%}
+    .pasos li:nth-child(2) .ico>*{animation-range:entry 60% cover 32%}.pasos li:nth-child(3) .ico>*{animation-range:entry 90% cover 36%}.pasos li:nth-child(4) .ico>*{animation-range:entry 115% cover 40%}
+    .pasos .ico .acento{animation-name:florece;transform-origin:12px 9.6px}
+  }
+}
+@keyframes llega{from{opacity:0;transform:translateY(22px)}}
+@keyframes sube{from{opacity:0;transform:translateY(34px)}}
+@keyframes luz{from{transform:translateX(-26%)}to{transform:translateX(30%)}}
+@keyframes viento{from{transform:rotate(-3.5deg)}to{transform:rotate(4deg)}}
+@keyframes acerca{from{transform:scale(1.1)}to{transform:scale(1)}}
+@keyframes dibuja{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+@keyframes florece{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes raya{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes raya-vuelta{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+@keyframes brota{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}

@@ -66,7 +66,7 @@ const falta = (q) => q.tipo === "una" ? st.r[q.id] == null : q.tipo === "varias"
 
 function ir(i, foco = true) {
   st.i = Math.max(-1, Math.min(N, i)); guardar();
-  $("#portada").hidden = st.i !== -1; $("#pregunta").hidden = !(st.i >= 0 && st.i < N); $("#resultado").hidden = st.i !== N; $("#avance").hidden = st.i < 0 || st.i === N;
+  $("#portada").hidden = st.i !== -1; $("#pregunta").hidden = !(st.i >= 0 && st.i < N); $("#resultado").hidden = st.i !== N; $("#avance").hidden = $("#raya").hidden = st.i < 0 || st.i === N; $("#raya").style.setProperty("--va", `${Math.round((st.i + 1) / N * 100)}%`);
   if (st.i === -1) { document.body.dataset.fondo = "citrino"; portada(); }
   else if (st.i === N) { document.body.dataset.fondo = "citrino"; resultado(); }
   else pregunta(PREGUNTAS[st.i]);
