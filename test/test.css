@@ -72,6 +72,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.5 Inter,sans-ser
 @media(prefers-reduced-motion:no-preference){.entra{animation:e .38s ease-out both}@keyframes e{from{opacity:0;transform:translateY(14px)}}.areas svg path,.areas svg circle{animation:e .7s ease-out both}}
 @media(prefers-reduced-motion:reduce){body,.pie{transition:none}}
 
+/* el PDF con los precios, recién al terminar */
+.pdf{margin-top:clamp(32px,5vw,56px);padding-top:clamp(28px,4vw,44px);border-top:1px solid #E3D9C5}.pdf h3{font-size:24px;margin-bottom:10px}.pdf p{margin:0 0 20px}
 /* la palabra marcada: una caja ajustada, que no toca la línea de arriba ni el signo que sigue */
 mark{background:linear-gradient(var(--sel),var(--sel)) 0 62%/100% 82% no-repeat;margin:0 .05em 0 -.03em}
 /* cuánto falta: una línea de tinta que se completa */

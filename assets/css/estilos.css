@@ -59,7 +59,7 @@ p{max-width:58ch;text-wrap:pretty}
 .portada .fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 100%}
 .portada .wrap{position:relative;display:flex;align-items:center;min-height:clamp(540px,calc(100vh - 72px),860px);padding-top:48px;padding-bottom:48px}
 .portada .texto{max-width:500px}
-.portada h1{font-size:clamp(46px,6.2vw,78px);line-height:1.02;letter-spacing:-.028em;margin-bottom:22px}
+.portada h1{font-size:clamp(44px,5.7vw,72px);line-height:1.02;letter-spacing:-.028em;margin-bottom:22px}
 .portada .bajada{max-width:34ch}
 .portada .nota{margin-top:34px;color:var(--negro)}
 @media (max-width:1080px){
@@ -143,6 +143,15 @@ p{max-width:58ch;text-wrap:pretty}
   .pasos li,.lista-servicios li{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px}
   .pasos .ico,.lista-servicios .ico{grid-row:1/span 2;margin:0}
 }
+/* papel debajo de los tramos de color, como en la página de servicios */
+.trabajo,.test,.contacto{isolation:isolate}
+.trabajo::before,.test::before,.contacto::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(../img/textura-papel.jpg?v=2) center/2000px;mix-blend-mode:soft-light;opacity:.5}
+/* marcas: cuatro por fila; las que se sumen siguen en otra fila igual */
+.trabajo{padding:clamp(56px,6.4vw,84px) 0}
+.proyectos{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(16px,1.9vw,22px);margin-top:clamp(22px,2.6vw,32px)}
+.proyecto .imagen{margin-bottom:14px}.proyecto h3{font-size:18px;margin-bottom:4px}.proyecto p{font-size:14.5px;line-height:1.5}
+.proyecto .etiqueta{font-size:13px}.proyecto .enlace{font-size:14.5px;min-height:44px;margin-top:0}
+@media (max-width:860px){.proyectos{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}}
 
 /* la línea a mano que une los tramos: cruza el borde entre dos secciones, en el aire que ya tienen */
 .hilo{position:relative;z-index:3;height:0;pointer-events:none}
